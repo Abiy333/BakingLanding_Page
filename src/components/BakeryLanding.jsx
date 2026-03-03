@@ -5,28 +5,28 @@ const NAV_LINKS = ["Story", "Menu", "Products", "Contact"];
 
 const PRODUCTS = [
   {
-    name: "Sourdough Miche",
-    desc: "72-hour cold-fermented with heritage wheat. A crackling crust and a custardy, open crumb that melts on the tongue.",
-    price: "$14",
-    badge: "Signature",
-    icon: "🍞",
-    note: "Baked Tue & Fri",
+    name: "Classic Romance Bundle",
+    desc: "A curated wine and sip experience featuring premium red wine, artisan chocolates, and a custom floral arrangement.",
+    price: "₦45,000",
+    badge: "Most Popular",
+    icon: "🍷",
+    note: "Limited to 20 slots",
   },
   {
-    name: "Almond Croissant",
-    desc: "Double-baked in house with house-made frangipane and hand-toasted slivered almonds. Flaky, buttery, sublime.",
-    price: "$6.50",
-    badge: "Bestseller",
-    icon: "🥐",
-    note: "Limited daily",
+    name: "Premium Valentine's Suite",
+    desc: "The ultimate luxury experience. Includes a private chef dinner, premium gift box, and professional photography session.",
+    price: "₦120,000",
+    badge: "Luxury",
+    icon: "💝",
+    note: "Pre-order only",
   },
   {
-    name: "Brown Butter Tart",
-    desc: "Vanilla bean pastry cream, seasonal fruit, and a browned-butter shell that shatters at the fork. Pure elegance.",
-    price: "$9",
-    badge: "Seasonal",
-    icon: "🥧",
-    note: "Weekend only",
+    name: "Wine & Sip Group Pass",
+    desc: "Perfect for couples or friends. Includes entry for two, painting materials, and an unlimited wine fountain.",
+    price: "₦30,000",
+    badge: "Best Value",
+    icon: "🎨",
+    note: "Feb 14th Only",
   },
 ];
 
@@ -511,7 +511,12 @@ export default function GoldenCrust() {
               </li>
             ))}
           </ul>
-          <button className="nav-cta nav-cta-desktop">Order Now</button>
+          <a
+            href="https://wa.me/07043886759?text=Hello! I am interested in the Valentine's Package."
+            className="bg-amber-700 text-white px-5 py-2 rounded-full hover:bg-amber-800 transition"
+          >
+            Order Now
+          </a>
           <button
             className="hamburger"
             onClick={() => setMenuOpen(true)}
@@ -781,4 +786,3 @@ export default function GoldenCrust() {
     </>
   );
 }
-export default GoldenCrust;

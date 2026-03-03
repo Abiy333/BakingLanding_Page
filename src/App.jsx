@@ -3,7 +3,7 @@ import GoldenCrust from "./components/BakeryLanding";
 function App() {
   return (
     <div className="App">
-      <BakeryLanding />
+      <GoldenCrust />
     </div>
   );
 }
